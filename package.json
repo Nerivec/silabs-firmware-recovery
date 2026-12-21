@@ -5,10 +5,10 @@
     "author": "Nerivec",
     "bugs": "https://github.com/Nerivec/silabs-firmware-recovery/issues",
     "devDependencies": {
-        "@biomejs/biome": "^2.6.4",
-        "@types/node": "^26.6.6",
-        "tsx": "^4.23.15",
-        "typescript": "^7.0.2"
+        "@biomejs/biome": "^2.6.11",
+        "@types/node": "^26.6.12",
+        "tsx": "^4.23.16",
+        "typescript": "^7.1.2"
     },
     "engines": {
         "node": ">=22.12.0"
